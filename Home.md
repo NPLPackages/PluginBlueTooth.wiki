@@ -9,7 +9,9 @@
 
 ## 串口驱动
 https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers 
-《串口驱动》 文件夹里面的是windows 的驱动。
+
+- [串口驱动.zip](https://github.com/NPLPackages/PluginBlueTooth/files/3701010/default.zip)
+
 ## 串口控制
 ## 串口软件
 串口调试软件在《串口调试软件》目录。
